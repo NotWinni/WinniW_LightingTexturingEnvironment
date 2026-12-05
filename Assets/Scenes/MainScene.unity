@@ -5440,6 +5440,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -180
       objectReference: {fileID: 0}
+    - target: {fileID: -6542599097899683283, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: -876546973899608171, guid: 62a5bd7c62b1921409e03845df524839, type: 3}
     - target: {fileID: -5913038001635406767, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.39544356
@@ -5466,7 +5470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2781443105954074300, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.69595134
+      value: 0.5931107
       objectReference: {fileID: 0}
     - target: {fileID: 2781443105954074300, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalRotation.x
@@ -5474,11 +5478,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2781443105954074300, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.71808904
+      value: -0.805121
       objectReference: {fileID: 0}
     - target: {fileID: 2781443105954074300, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -91.794
+      value: -107.244
       objectReference: {fileID: 0}
     - target: {fileID: 6304251224067818874, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5512,6 +5516,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.y
       value: -136.258
       objectReference: {fileID: 0}
+    - target: {fileID: 7918130546918740767, guid: da247c99f0ba72d42824115ef7575f26, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: -876546973899608171, guid: 62a5bd7c62b1921409e03845df524839, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7054,7 +7062,7 @@ ParticleSystem:
     m_TextureAlphaAffectsParticles: 1
     m_TextureBilinearFiltering: 0
     randomDirectionAmount: 1
-    sphericalDirectionAmount: 1
+    sphericalDirectionAmount: 0.7
     randomPositionAmount: 1
     radius:
       value: 20
@@ -11071,7 +11079,7 @@ Transform:
   m_GameObject: {fileID: 1796096130}
   serializedVersion: 2
   m_LocalRotation: {x: 0.06162843, y: 0.70441604, z: -0.70441604, w: -0.06162843}
-  m_LocalPosition: {x: 1151, y: 790, z: 96}
+  m_LocalPosition: {x: 1042, y: 750, z: 96}
   m_LocalScale: {x: 3.248434, y: 3.248434, z: 3.248434}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11891,7 +11899,7 @@ ParticleSystem:
     m_TextureAlphaAffectsParticles: 1
     m_TextureBilinearFiltering: 0
     randomDirectionAmount: 1
-    sphericalDirectionAmount: 1
+    sphericalDirectionAmount: 0.68
     randomPositionAmount: 1
     radius:
       value: 20
