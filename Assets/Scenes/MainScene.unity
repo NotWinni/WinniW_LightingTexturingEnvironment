@@ -5258,7 +5258,7 @@ Light:
   serializedVersion: 13
   m_Type: 1
   m_Color: {r: 0.36614448, g: 0.47152984, b: 0.6226415, a: 1}
-  m_Intensity: 1.25
+  m_Intensity: 1.5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -5948,7 +5948,7 @@ PrefabInstance:
     - target: {fileID: -6032472280847746097, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: -876546973899608171, guid: b4e5a860360854c4dacc66795abf3e18, type: 3}
+      objectReference: {fileID: -876546973899608171, guid: f176299afeac82c47991a807a6ce75f8, type: 3}
     - target: {fileID: -5642500623503707445, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: m_ReceiveGI
       value: 1
@@ -5960,7 +5960,7 @@ PrefabInstance:
     - target: {fileID: -5642500623503707445, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: -876546973899608171, guid: b4e5a860360854c4dacc66795abf3e18, type: 3}
+      objectReference: {fileID: -876546973899608171, guid: f176299afeac82c47991a807a6ce75f8, type: 3}
     - target: {fileID: -438511555253654275, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: m_LocalScale.y
       value: 2.3862
@@ -5984,7 +5984,7 @@ PrefabInstance:
     - target: {fileID: 1094373649264945981, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: -876546973899608171, guid: b4e5a860360854c4dacc66795abf3e18, type: 3}
+      objectReference: {fileID: -876546973899608171, guid: f176299afeac82c47991a807a6ce75f8, type: 3}
     - target: {fileID: 4674669284728013643, guid: 3c77035e2842ebe4d8c8a16b498ea5e3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.834
